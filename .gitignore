@@ -1,0 +1,9 @@
+.env
+session.json
+history.db
+bot.log
+inbox/
+posted/
+rejected/
+tmp/
+__pycache__/
